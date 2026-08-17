@@ -1,0 +1,39 @@
+{
+  "n_rows": 1460,
+  "n_train": 1168,
+  "n_test": 292,
+  "r2_train": 0.5623,
+  "r2_test": 0.6286,
+  "adjusted_r2_test": 0.6248,
+  "mape_test": 22.96,
+  "rmse_test": 53371.56,
+  "mae_test": 36569.64,
+  "intercept": 56862.58,
+  "coefficients": {
+    "GrLivArea": 100.6369,
+    "BedroomAbvGr": -26645.5325,
+    "TotalBath": 27083.2077
+  },
+  "std_coefficients": {
+    "BedroomAbvGr": -21436.61,
+    "TotalBath": 17063.22,
+    "GrLivArea": 52754.68
+  },
+  "feature_ranges": {
+    "GrLivArea": [
+      334.0,
+      5642.0,
+      1464.0
+    ],
+    "BedroomAbvGr": [
+      0.0,
+      8.0,
+      3.0
+    ],
+    "TotalBath": [
+      0.0,
+      3.5,
+      2.0
+    ]
+  }
+}
