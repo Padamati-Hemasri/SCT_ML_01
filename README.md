@@ -15,7 +15,7 @@ Ames Housing dataset — "House Prices: Advanced Regression Techniques"
 
 ## Technologies
 
-Python 3.11 · pandas · NumPy · scikit-learn · matplotlib · seaborn · Streamlit · Plotly · joblib
+Python 3.13 · pandas · NumPy · scikit-learn · matplotlib · seaborn · Streamlit · Plotly · joblib
 
 (see `requirements.txt` for versions)
 
